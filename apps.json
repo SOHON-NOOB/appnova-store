@@ -1,0 +1,18 @@
+[
+  {
+    "name": "My App One",
+    "description": "Write your first app description here.",
+    "category": "Tools",
+    "version": "1.0.0",
+    "size": "50 MB",
+    "url": "https://github.com"
+  },
+  {
+    "name": "My App Two",
+    "description": "Write your second app description here.",
+    "category": "Tools",
+    "version": "1.0.0",
+    "size": "100 MB",
+    "url": "https://github.com"
+  }
+]
