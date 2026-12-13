@@ -14,5 +14,15 @@
     "version": "1.0.0",
     "size": "100 MB",
     "url": "https://github.com"
+  },
+  {
+    "id": "appnova",
+    "name": "appnova",
+    "description": "this app Play Store type",
+    "category": "Play Store",
+    "version": "1.0.0",
+    "size": "48.8 MB",
+    "url": "https://github.com/SOHON-NOOB/appnova-store/releases/download/appnova-v1-0-0/appnova.apk",
+    "icon": "https://raw.githubusercontent.com/SOHON-NOOB/appnova-store/main/icons/appnova.png"
   }
 ]
