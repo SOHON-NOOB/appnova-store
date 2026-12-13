@@ -1,13 +1,5 @@
 [
   {
-    "name": "My App Two",
-    "description": "Write your second app description here.",
-    "category": "Tools",
-    "version": "1.0.0",
-    "size": "100 MB",
-    "url": "https://github.com"
-  },
-  {
     "id": "appnova",
     "name": "appnova",
     "description": "this app Play Store type",
