@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "id": "craftly",
+    "name": "craftly",
+    "description": "Craftly is an unofficial, fan-made app. It is not an official Minecraft product and is not approved by or associated with Mojang Studios or Microsoft. Minecraft is a trademark of Mojang\n\nStudios.",
+    "whatsNew": "",
+    "category": "Minecraft addon",
+    "version": "1.0.19",
+    "size": "24.5 MB",
+    "url": "https://github.com/SOHON-NOOB/appnova-store/releases/download/craftly-v1-0-19/craftly.apk",
+    "sha256": "8a1a3fe9306d05cffe667b9beca56bd7911eddada754762047fd09e29a0edb5f",
+    "icon": "https://raw.githubusercontent.com/SOHON-NOOB/appnova-store/main/icons/craftly.png?v=1797278810454",
+    "screenshots": [],
+    "publisher": "sohon-noob",
+    "hidden": false
+  }
+]
